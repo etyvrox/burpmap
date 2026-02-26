@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  burpmap:
+    build: .
+    image: burpmap:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - burpmap_data:/data
+    restart: unless-stopped
+    environment:
+      - DB_PATH=/data/burpmap.db
+
+volumes:
+  burpmap_data:
