@@ -2,7 +2,9 @@
 
 A self-hosted tool for turning Burp Suite HTTP proxy exports into an interactive API coverage map. Upload an XML file, get a structured view of every endpoint — organized by host and path, with request/response inspection, per-endpoint notes, and a pannable mind map.
 
-![List view](https://placeholder/list) <!-- replace with actual screenshot -->
+<img width="1502" height="777" alt="Screenshot 2026-02-26 at 18 31 27" src="https://github.com/user-attachments/assets/c9f3905c-1be2-4e3c-866f-6c6a522d0af6" />
+<img width="1501" height="791" alt="Screenshot 2026-02-26 at 18 31 04" src="https://github.com/user-attachments/assets/76d533f0-407c-4832-be12-4c5bce468810" />
+
 
 ---
 
